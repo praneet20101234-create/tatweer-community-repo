@@ -10,7 +10,7 @@ The app opens on **Liwa Dune Lodge**, a sample desert camp with 12 chalets. Its 
 
 **Live demo:** https://jazzy-puppy-8bd48d.netlify.app (pick Liwa Dune Lodge in the Site menu) · **Video:** [add link] · **Deck:** [add link]
 
-> All buildings, bills and readings in the app are sample data. No real person's bill or name is stored in this repository. This is the same Vortex codebase the team entered in the Environment track, framed and defaulted for visitor hosts.
+> All buildings, bills and readings in the app are sample data. No real person's bill is stored in this repository. This is the same Vortex codebase the team entered in the Environment track, framed and defaulted for visitor hosts.
 
 ## Proof
 
@@ -63,7 +63,7 @@ Free for homes and small hosts. **Ledger** at AED 500 per site per month for cam
 
 ## Data and consent
 
-Bills are collected only with consent. Names and account numbers are masked, and only kWh, AED and billing month are kept. Tester bills, photos and names are never committed.
+Bills are collected only with consent. Names and account numbers are masked, and only kWh, AED and billing month are kept. Tester bills and photos are never committed.
 
 ## AI tools used
 
