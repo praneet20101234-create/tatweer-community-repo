@@ -8,7 +8,7 @@ Vortex reads a host's TAQA bill from a photo, shows how much went to cooling and
 
 The app opens on **Liwa Dune Lodge**, a sample desert camp with 12 chalets. Its biggest waste: "Empty chalet cooled for 3 days before check-in".
 
-**Live demo:** https://jazzy-puppy-8bd48d.netlify.app (pick Liwa Dune Lodge in the Site menu) · **Video:** [add link] · **Deck:** [add link]
+**Live demo:** https://jazzy-puppy-8bd48d.netlify.app (pick Liwa Dune Lodge in the Site menu) · **Video:** https://www.youtube.com/watch?v=nGyN_-2Phjk · **Deck:** [add link]
 
 > All buildings, bills and readings in the app are sample data. No real person's bill is stored in this repository. This is the same Vortex codebase the team entered in the Environment track, framed and defaulted for visitor hosts.
 
