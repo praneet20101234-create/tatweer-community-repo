@@ -127,7 +127,7 @@ export const BUILDINGS: Building[] = [
     type: "Desert camp, 12 chalets",
     floors: 2,
     cols: 4,
-    owner: "Lodge manager",
+    owner: "Salem (lodge manager)",
     tenant: "Guests (Liwa Festival season)",
     outsideC: 27,
     monthlyKwh: monthly(290_000, 0.38),

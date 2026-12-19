@@ -1,14 +1,16 @@
-# Vortex
+# Vortex for Liwa hosts
 
-**Tatweer Edition 2 · Environment track · Al Dhafra, UAE**
+**Tatweer Edition 2 · Community track ("From visitors to opportunity") · Al Dhafra, UAE**
 
-In Al Dhafra, cooling a room costs seawater. Most electricity here comes from gas plants paired with desalination (Mirfa, Shuweihat), which return brine to the Gulf near the Marawah seagrass beds. A bill shows kWh and AED, never the water or the brine.
+Liwa Festival brings thousands of visitors to Al Dhafra. The desert camps, lodges and chalets that host them pay their biggest running cost on cooling: empty chalets cooled for days before check-in, tent walls open during service, doors held open by guests. Every one of those kWh also costs seawater, because Al Dhafra's power comes from plants paired with desalination at Mirfa and Shuweihat.
 
-Vortex reads a TAQA or DEWA bill from a photo, shows how much of it went to cooling and what that cost in desalinated water, brine and CO2, then sends a weekly WhatsApp **Heat Plan** with three simple actions. The next bill becomes a weather-adjusted **Savings Statement**. No hardware, no installer.
+Vortex reads a host's TAQA bill from a photo, shows how much went to cooling and what that cost in AED, desalinated water and brine, then sends the manager a weekly WhatsApp **Heat Plan** with three simple actions. The next bill becomes a weather-adjusted **Savings Statement**. No hardware, no installer. Hosts welcome more visitors for less money, and the money saved stays in Al Dhafra.
 
-**Live demo:** https://jazzy-puppy-8bd48d.netlify.app · **Video:** [add link] · **Deck:** [add link]
+The app opens on **Liwa Dune Lodge**, a sample desert camp with 12 chalets. Its biggest waste: "Empty chalet cooled for 3 days before check-in".
 
-> All buildings, bills and readings in the app are sample data. No real person's bill or name is stored in this repository.
+**Live demo:** https://jazzy-puppy-8bd48d.netlify.app (pick Liwa Dune Lodge in the Site menu) · **Video:** [add link] · **Deck:** [add link]
+
+> All buildings, bills and readings in the app are sample data. No real person's bill or name is stored in this repository. This is the same Vortex codebase the team entered in the Environment track, framed and defaulted for visitor hosts.
 
 ## Proof
 
@@ -55,7 +57,7 @@ npm run dev                  # http://localhost:3000
 
 ## How Vortex keeps going
 
-Free for homes. **Ledger** at AED 500 per site per month for businesses that must report emissions under Decree-Law 11. **Autopilot** (roadmap): BMS control paid from a share of verified savings. Facility-management partners resell and keep part of our share.
+Free for homes and small hosts. **Ledger** at AED 500 per site per month for camps, lodges and hotels that must report emissions under Decree-Law 11. **Autopilot** (roadmap): BMS control paid from a share of verified savings. Facility-management partners resell and keep part of our share.
 
 **Future roadmap (not in this MVP):** Autopilot (BMS control, shared savings), Away Mode, Green Points, tenant bill split.
 

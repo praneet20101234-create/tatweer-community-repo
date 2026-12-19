@@ -9,7 +9,7 @@ const plexMono = IBM_Plex_Mono({ variable: "--font-plex-mono", subsets: ["latin"
 export const metadata: Metadata = {
   title: "Vortex",
   description:
-    "Vortex reads a UAE electricity bill, shows how much went to cooling and the desalinated water behind it, and sends a weekly plan on WhatsApp. Tatweer Edition 2, Environment track.",
+    "Vortex reads a UAE electricity bill, shows how much went to cooling and the desalinated water behind it, and sends a weekly plan on WhatsApp, so Liwa hosts welcome more visitors for less. Tatweer Edition 2, Community track.",
 };
 
 export default function RootLayout({ children }: Readonly<{ children: React.ReactNode }>) {

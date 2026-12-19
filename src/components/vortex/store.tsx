@@ -22,7 +22,7 @@ const VortexContext = React.createContext<Ctx | null>(null);
 
 export function VortexProvider({ children }: { children: React.ReactNode }) {
   const [demoMode, setDemoModeState] = React.useState(false);
-  const [buildingId, setBuildingId] = React.useState(BUILDINGS[0].id);
+  const [buildingId, setBuildingId] = React.useState((BUILDINGS.find((b) => b.id === "liwa-camp") ?? BUILDINGS[0]).id);
   const [setpointDelta, setSetpointDelta] = React.useState(0);
   const [nightSetback, setNightSetback] = React.useState(false);
   const [shadeWest, setShadeWest] = React.useState(false);

@@ -8,6 +8,7 @@ People in Al Dhafra can already see their usage in utility apps, control AC with
 | Smart thermostats and BMS (building management systems) | Automatic control | Need hardware and an installer; too costly for most villas, camps and small buildings | Works from a bill photo and WhatsApp |
 | Energy audit consultants | Detailed site advice | One-off and costly, no proof of savings afterwards | Weekly plan plus a weather-adjusted Savings Statement |
 | Utility analytics platforms (e.g. Bidgely with Moro Hub) | Smart-meter insights | Sold to utilities, not owners; no water or brine view | Owner-first, works from a bill |
+| Booking and festival platforms (Booking.com, Airbnb, Liwa Festival listings) | Bring visitors to hosts | Give hosts no help with their biggest running cost: cooling empty chalets and tents | Shows each host what cooling costs per guest-night, in AED and water, and what to fix this week |
 | Carbon reporting tools | Scope 2 reports | Built for large companies, no water view | Ledger: Decree-Law 11 ready report with water and brine |
 
 We found no tool in Al Dhafra that links a building's cooling to desalinated water and brine.
